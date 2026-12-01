@@ -8,7 +8,7 @@
 
 | Dossier | Contenu |
 |---|---|
-| `logo/` | Sources du logo (SVG) et versions prêtes pour l'imprimeur dans `logo/impression/` : logo horizontal et icône, en couleur, fond sombre, noir et blanc (PDF, SVG, PNG) |
+| `logo/` | Comment le logo est fait (`logo/LISEZ-MOI.md`), sources du logo (SVG) et versions prêtes pour l'imprimeur dans `logo/impression/` : logo horizontal et icône, en couleur, fond sombre, noir et blanc (PDF, SVG, PNG) |
 | `carte-visite/` | Carte de visite recto-verso au gabarit Vistaprint (88 × 58 mm avec fonds perdus), PDF vectoriels |
 | `t-shirt/` | Devant et dos, blanc et noir, et fiches techniques pour l'imprimeur |
 | `depuis-session-cloud/` | Versions plus récentes des t-shirts (dos refait) |
