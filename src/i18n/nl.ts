@@ -46,6 +46,7 @@ export const nl = {
     droits: 'Alle rechten voorbehouden',
     credit: 'Website ontworpen door',
     creditQuestion: 'Een website zoals deze?',
+    creditOu: 'of',
     creditSujet: 'Een website zoals die van Ely Facade',
     entreprise: 'Het bedrijf',
     menuAria: 'Sitemap',

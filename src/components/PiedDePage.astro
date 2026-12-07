@@ -22,7 +22,7 @@ const pied = textes.piedDePage;
 const liens = liensNavigation(langue);
 
 /** Le concepteur du site (crédit en bas de page). */
-const CONCEPTEUR = { nom: 'Claudiu Popadiuc', email: 'claudiu.dev@outlook.com' };
+const CONCEPTEUR = { nom: 'Claudiu Popadiuc', email: 'info@claudiudev.be', site: 'https://claudiudev.be', adresse: 'www.claudiudev.be' };
 const mailConcepteur = `mailto:${CONCEPTEUR.email}?subject=${encodeURIComponent(pied.creditSujet)}`;
 
 // Le QR code est dessiné à la construction du site : aucun service extérieur, il encode directement le lien d'avis.
@@ -92,7 +92,7 @@ const cote = n + 2 * marge;
     </div>
 
     <p class="pied__credit">
-      {pied.credit} <a href={mailConcepteur}>{CONCEPTEUR.nom}</a> · {pied.creditQuestion} <a href={mailConcepteur}>{CONCEPTEUR.email}</a>
+      {pied.credit} <a href={CONCEPTEUR.site}>{CONCEPTEUR.nom}</a>. {pied.creditQuestion} <a href={CONCEPTEUR.site}>{CONCEPTEUR.adresse} ↗</a> {pied.creditOu} <a href={mailConcepteur}>{CONCEPTEUR.email}</a>
     </p>
   </div>
 </footer>

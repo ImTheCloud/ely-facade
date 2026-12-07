@@ -138,7 +138,7 @@ Le dossier [`design/`](design) rassemble le logo (SVG, PDF, PNG), la carte de vi
 <div align="center">
 
 Logo, site et illustrations conçus et développés par **Claudiu Popadiuc**
-[claudiu.dev@outlook.com](mailto:claudiu.dev@outlook.com?subject=Un%20site%20comme%20celui%20d%27Ely%20Facade)
+[claudiudev.be](https://claudiudev.be), [info@claudiudev.be](mailto:info@claudiudev.be?subject=Un%20site%20comme%20celui%20d%27Ely%20Facade)
 
 *Un site comme celui-ci pour votre entreprise ? Écrivez-moi.*
 

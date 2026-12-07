@@ -46,6 +46,7 @@ export const fr = {
     droits: 'Tous droits réservés',
     credit: 'Site conçu par',
     creditQuestion: 'Un site comme celui-ci ?',
+    creditOu: 'ou',
     creditSujet: 'Un site comme celui d’Ely Facade',
     entreprise: 'L’entreprise',
     menuAria: 'Plan du site',
